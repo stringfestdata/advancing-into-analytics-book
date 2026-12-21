@@ -1,10 +1,17 @@
-# _Advancing into Analytics_
+# _Advancing into Analytics: From Excel to Python and R_
 
+Companion files for [George Mount’s book](https://stringfestanalytics.com/book/) (O’Reilly Media, 2021).
 
+<img src="cover.jpg" alt="Cover of Advancing into Analytics by George Mount" width="400">
 
-<img src="cover.jpg" width="400">
+## Follow along with the book
 
+To get all the files, select **Code** → **Download ZIP** on GitHub and unzip the folder.
 
-Data sources and scripts for _Modern Data Analytics in Excel: Using Power Query, Power Pivot and More for Enhanced Data Analytics_ by George Mount (O'Reilly, 2024).
+The chapter files are in the main folder. Look for your chapter number in the filename.
 
-Copies of the starter and solution workbooks for each chapter are available in this main folder. The exercise starter and solution workbooks are found in the `exercises` workbooks. 
+- **Excel** — Start with the [Chapter 1 workbook](ch-1.xlsx).
+- **R** — Open the [Chapter 6 script](ch-6.R) to follow the first R examples.
+- **Python** — Open the [Chapter 10 notebook](ch-10.ipynb) in Jupyter.
+
+You’ll find the [datasets](datasets/) and [exercise solutions](exercise-solutions/) in their own folders.
